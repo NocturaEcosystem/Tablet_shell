@@ -1,0 +1,43 @@
+.panel {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 1vw;
+    width: fit-content;
+    min-width: 15vw;
+    height: 6vh;
+    padding: 1rem;
+    background-color: var(--primaryColor);
+    backdrop-filter: var(--blur);
+    margin: 0 auto;
+    border-radius: var(--radi);
+    transition: transform var(--reactTime) ease;
+    justify-content: center;
+    transform: scale(1.1);
+    top: 80vh;
+}
+
+
+.app-wrap {
+    position: relative;
+    align-self: center;
+}
+
+.app-wrap::after {
+    content: attr(data-name);
+    position: absolute;
+    top: -3vh;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: #222;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+    white-space: nowrap;
+}

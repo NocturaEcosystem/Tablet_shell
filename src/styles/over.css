@@ -1,0 +1,108 @@
+.over-wrap {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: -60vh;
+    left:0vw;
+    width: 95vw;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 65vh;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: var(--primaryColor);
+    transition: all var(--reactTime) ease;
+}
+.over-wrap > *:active {
+    transform: scale(--scaleAmnt);
+}
+
+.cardBox {
+    display: flex;
+    width: 100%;
+    margin-left: -3vw;
+    height: fit-content;
+    justify-content: space-evenly;
+}
+
+.scrolls {
+    display: flex;
+    margin-right: 9vw;
+    flex-direction: column;
+    gap: 3vh;
+    margin-top: 5vh;
+    align-items: flex-end;
+}
+
+.scroll {
+    height: 5vh;
+    outline: 2px solid black;
+    width: 25vw;
+    background-color: var(--primaryColor);
+    border-radius: var(--radi);
+}
+
+.controlPanel {
+    display: flex;
+    flex-direction: column;
+    top: 0px;
+    width: 55%;
+    height: 100%;
+    border-bottom-left-radius: calc(var(--radi) + 10px);
+    background-color: var(--primaryContrast);
+    align-self: flex-end;
+    padding: 2vh;
+    gap: 5%;
+}
+
+.cuteLine {
+    position: relative;
+    z-index: -1000;
+    height: 1vh;
+    width: 70vw;
+    margin-left: unset;
+    margin-top: 3vh;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primaryContrast);
+    align-self: flex-end;
+}
+
+.over-wrap:active{
+    top: 0vh;
+}
+
+.toplayer-controlpPanel {
+    display: flex;
+    height: 47%;
+    margin-top: 5%;
+    margin-left: 5%;
+    gap: 6%;
+}
+
+.music-box {
+    width: 50%;
+    height: 85%;
+}
+
+.controls-box {
+    display: grid;
+    padding: 1vh;
+    width: 30%;
+    height: 120%;
+}
+
+.bottomlayer-controlPanel {
+    margin-left: 5%;
+    display: flex;
+    width: 97%;
+    height: 40%;
+}
+
+
+.mini-widget {
+    height: 10vh;
+    width: 20vw;
+    margin-top: 10%;
+    margin-left: -15%;
+}
